@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vicky Tarla | Hair Atelier</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="brand">
+            <div class="brand-mark">VT</div>
+            <div class="brand-text">
+                <h1>Vicky Tarla</h1>
+                <p data-i18n="brand_tagline">Hair Atelier</p>
+            </div>
+        </div>
+        <nav class="nav">
+            <a href="#about" data-i18n="nav_about">Σχετικά</a>
+            <a href="#services" data-i18n="nav_services">Υπηρεσίες</a>
+            <a href="#booking" data-i18n="nav_booking">Ραντεβού</a>
+            <a href="#contact" data-i18n="nav_contact">Επικοινωνία</a>
+        </nav>
+        <button id="langBtn" class="lang-btn" type="button">EN</button>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow" data-i18n="hero_eyebrow">Elegant hair, thoughtful care</span>
+                <h2 data-i18n="hero_title">Ατμοσφαιρικό κομμωτήριο με κομψές υπηρεσίες</h2>
+                <p data-i18n="hero_subtitle">
+                    Συνδυάζουμε τεχνική, αισθητική και προσωπική φροντίδα για να δημιουργήσουμε το στιλ που σου ταιριάζει.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn primary" href="#booking" data-i18n="hero_cta">Κλείσε ραντεβού</a>
+                    <a class="btn ghost" href="#services" data-i18n="hero_secondary">Δες υπηρεσίες</a>
+                </div>
+            </div>
+            <div class="hero-panel">
+                <div class="hero-card">
+                    <h3 data-i18n="hero_card_title">Σήμερα</h3>
+                    <p data-i18n="hero_card_text">Διαθεσιμότητα &amp; προτάσεις χτενίσματος.</p>
+                    <div class="hero-badge" data-i18n="hero_badge">Premium εμπειρία</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="section about">
+            <div class="section-header">
+                <h2 data-i18n="about_title">Η φιλοσοφία μας</h2>
+                <p data-i18n="about_text">
+                    Δημιουργούμε ένα ήρεμο, κομψό περιβάλλον με προσωπική προσέγγιση, ώστε κάθε ραντεβού να γίνεται μια μικρή τελετουργία.
+                </p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <h3 data-i18n="about_card_1_title">Προσωποποιημένη φροντίδα</h3>
+                    <p data-i18n="about_card_1_text">Ακούμε, προτείνουμε και σχεδιάζουμε το αποτέλεσμα που θέλεις.</p>
+                </div>
+                <div class="about-card">
+                    <h3 data-i18n="about_card_2_title">Κομψά προϊόντα</h3>
+                    <p data-i18n="about_card_2_text">Επιλέγουμε κορυφαίες σειρές για υγεία και λάμψη.</p>
+                </div>
+                <div class="about-card">
+                    <h3 data-i18n="about_card_3_title">Ήρεμη ατμόσφαιρα</h3>
+                    <p data-i18n="about_card_3_text">Φυσικό φως, καθαρές γραμμές και μικρές λεπτομέρειες.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="section services">
+            <div class="section-header">
+                <h2 data-i18n="services_title">Υπηρεσίες</h2>
+                <p data-i18n="services_text">Επιλογές για κάθε περίσταση με έμφαση στη λεπτομέρεια.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <h3 data-i18n="service_1_title">Κούρεμα &amp; Styling</h3>
+                    <p data-i18n="service_1_text">Σύγχρονα κουρέματα με προσεγμένο styling.</p>
+                </div>
+                <div class="service-card">
+                    <h3 data-i18n="service_2_title">Βαφή &amp; Balayage</h3>
+                    <p data-i18n="service_2_text">Τονισμοί που αναδεικνύουν το φυσικό σου χρώμα.</p>
+                </div>
+                <div class="service-card">
+                    <h3 data-i18n="service_3_title">Θεραπείες</h3>
+                    <p data-i18n="service_3_text">Ενυδάτωση, αναδόμηση και λάμψη.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="section booking">
+            <div class="section-header">
+                <h2 data-i18n="booking_title">Κλείσε ραντεβού</h2>
+                <p data-i18n="booking_text">
+                    Δες τα διαθέσιμα slots της κομμώτριας και διάλεξε ώρα. Οι κρατήσεις εμφανίζονται άμεσα.
+                </p>
+            </div>
+
+            <div class="booking-layout">
+                <div class="calendar-card">
+                    <div class="calendar-header">
+                        <button class="icon-btn" id="prevMonth" type="button" aria-label="Previous month">‹</button>
+                        <div>
+                            <h3 id="calendarMonth">Φεβρουάριος 2026</h3>
+                            <p class="calendar-note" data-i18n="calendar_note">Δούλευει Τρι–Σαβ, 10:00–18:00</p>
+                        </div>
+                        <button class="icon-btn" id="nextMonth" type="button" aria-label="Next month">›</button>
+                    </div>
+                    <div class="calendar-weekdays">
+                        <span data-i18n="day_mon">Δε</span>
+                        <span data-i18n="day_tue">Τρ</span>
+                        <span data-i18n="day_wed">Τε</span>
+                        <span data-i18n="day_thu">Πε</span>
+                        <span data-i18n="day_fri">Πα</span>
+                        <span data-i18n="day_sat">Σα</span>
+                        <span data-i18n="day_sun">Κυ</span>
+                    </div>
+                    <div id="calendarGrid" class="calendar-grid"></div>
+                    <div class="calendar-legend">
+                        <span><i class="legend available"></i> <span data-i18n="legend_available">Διαθέσιμο</span></span>
+                        <span><i class="legend booked"></i> <span data-i18n="legend_booked">Κλεισμένο</span></span>
+                        <span><i class="legend pending"></i> <span data-i18n="legend_pending">Σε αναμονή</span></span>
+                    </div>
+                </div>
+
+                <div class="slots-card">
+                    <div class="slots-header">
+                        <h3 data-i18n="slots_title">Διαθέσιμες ώρες</h3>
+                        <p id="selectedDate" class="muted"></p>
+                    </div>
+                    <div id="slotsList" class="slots-list"></div>
+
+                    <form id="bookingForm" class="booking-form">
+                        <h4 data-i18n="form_title">Αίτημα ραντεβού</h4>
+                        <div class="form-row">
+                            <label data-i18n="form_name">Ονοματεπώνυμο</label>
+                            <input type="text" id="clientName" placeholder="Π.χ. Μαρία Παπαδοπούλου" data-i18n-placeholder="form_name_ph" required>
+                        </div>
+                        <div class="form-row">
+                            <label data-i18n="form_phone">Τηλέφωνο</label>
+                            <input type="tel" id="clientPhone" placeholder="69xxxxxxxx" data-i18n-placeholder="form_phone_ph" required>
+                        </div>
+                        <div class="form-row">
+                            <label data-i18n="form_service">Υπηρεσία</label>
+                            <select id="serviceType" required>
+                                <option value="cut" data-i18n="service_option_cut">Κούρεμα</option>
+                                <option value="color" data-i18n="service_option_color">Βαφή</option>
+                                <option value="treatment" data-i18n="service_option_treatment">Θεραπεία</option>
+                                <option value="style" data-i18n="service_option_style">Χτένισμα</option>
+                            </select>
+                        </div>
+                        <div class="form-row">
+                            <label data-i18n="form_time">Ώρα ραντεβού</label>
+                            <input type="text" id="selectedSlot" readonly required data-i18n-placeholder="form_time_ph" placeholder="Διάλεξε ώρα από πάνω">
+                        </div>
+                        <button class="btn primary full" type="submit" data-i18n="form_submit">Αποστολή</button>
+                        <p id="formMessage" class="form-message"></p>
+                        <p class="form-note" data-i18n="form_note">
+                            * Για το demo, οι κρατήσεις αποθηκεύονται μόνο σε αυτόν τον υπολογιστή.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="section-header">
+                <h2 data-i18n="contact_title">Επικοινωνία</h2>
+                <p data-i18n="contact_text">Είμαστε εδώ για ό,τι χρειαστείς.</p>
+            </div>
+            <div class="contact-grid">
+                <div>
+                    <p><strong data-i18n="contact_address_label">Διεύθυνση:</strong> <span data-i18n="contact_address">Αγ. Τριάδος 12, Αθήνα</span></p>
+                    <p><strong data-i18n="contact_phone_label">Τηλέφωνο:</strong> <span>210 0000000</span></p>
+                    <p><strong data-i18n="contact_hours_label">Ώρες:</strong> <span data-i18n="contact_hours">Τρί–Σαβ 10:00–18:00</span></p>
+                </div>
+                <div class="contact-card">
+                    <h3 data-i18n="contact_card_title">Κλείσε μέσω τηλεφώνου</h3>
+                    <p data-i18n="contact_card_text">Θέλεις άμεση επιβεβαίωση; Κάλεσέ μας και θα βρούμε ώρα.</p>
+                    <a class="btn ghost" href="tel:2100000000" data-i18n="contact_cta">Κλήση τώρα</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 Vicky Tarla</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
